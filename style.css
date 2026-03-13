@@ -1,0 +1,135 @@
+*{
+    border: solid 1px black;   /* 這行是為了方便查看元素的邊界，實際使用時可以刪除 */
+}
+html{
+    border: solid 1px red;     /* 這行是為了方便查看元素的邊界，實際使用時可以刪除 */
+    height: 100%;
+    width: 100%;
+}
+body{
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #000; /* 背景設為黑色 */
+    color: #fff; /* 預設文字顏色設為白色 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+h1, h2, h3 {
+    margin: 0;
+    padding: 0;
+    color: #4a4a4a;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-top: 20px;
+}
+
+h3 {
+    font-size: 1.2rem;
+    margin-top: 15px;
+}
+
+.container {
+    border: 5px solid #6f4e37; /* 咖啡色邊框 */
+    border-radius: 10px;
+    padding: 10px;
+    background: #fff;
+    width: 90%;
+    max-width: 1200px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.card{
+    display: flex;
+    flex-direction: row;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.left{
+    width: 40%;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Roasted_coffee_beans.jpg/1280px-Roasted_coffee_beans.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.right{
+    width: 60%;
+    padding: 20px 30px;
+    color: #333; /* 調整右側文字顏色為深灰色 */
+}
+
+.right .s_text {
+    font-size: 1rem;
+    color: #888;
+    font-weight: 300;
+}
+
+.right p {
+    margin: 10px 0;
+    text-align: justify;
+}
+
+.right ul {
+    list-style: none;
+    padding: 0;
+}
+
+.right ul li {
+    margin-bottom: 15px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.right ul li h3 {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.right ul li:before {
+    content: '•';
+    color: #4a4a4a;
+    font-size: 1.5rem;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;
+    margin-bottom: 20px; /* 與網頁底部保持距離 */
+}
+
+.button {
+    background-color: #6f4e37; /* 咖啡色 */
+    color: #fff;
+    padding: 10px 20px;
+    text-align: center;
+    border-radius: 5px;
+    font-size: 15px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.button a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #5a3d2b; /* 深咖啡色 */
+}
